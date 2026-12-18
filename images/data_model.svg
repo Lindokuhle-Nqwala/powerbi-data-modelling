@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="720" viewBox="0 0 1480 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1480" height="720" fill="#ffffff"/>
+<text x="30" y="44" font-size="24" font-weight="700" fill="#1f2937">Power BI data model: star schema with several fact tables</text>
+<text x="30" y="72" font-size="15" fill="#6b7280">Each line is a relationship: the dimension filters the fact table. The dashed line is the inactive bill-to city relationship (role-playing dimension).</text>
+<line x1="263" y1="132" x2="143" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="263" y1="132" x2="383" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="263" y1="132" x2="623" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="263" y1="132" x2="863" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="263" y1="132" x2="1103" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="643" y1="132" x2="143" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="643" y1="132" x2="623" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="1023" y1="132" x2="623" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="143" y1="362" x2="1323" y2="132" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="383" y1="602" x2="383" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="383" y1="602" x2="623" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="863" y1="602" x2="383" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="863" y1="602" x2="1343" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="1263" y1="602" x2="1343" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<line x1="1263" y1="602" x2="623" y2="362" stroke="#9ca3af" stroke-width="1.6"/>
+<path d="M303,157 Q643,187 833,337" fill="none" stroke="#9ca3af" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="30" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="143" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_customer</text>
+<text x="143" y="378" text-anchor="middle" font-size="12" fill="#4b5563">customer, segment, region</text>
+<rect x="270" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="383" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_product</text>
+<text x="383" y="378" text-anchor="middle" font-size="12" fill="#4b5563">brand, subcategory, category</text>
+<rect x="510" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="623" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_date</text>
+<text x="623" y="378" text-anchor="middle" font-size="12" fill="#4b5563">date, year, month</text>
+<rect x="750" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="863" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_geo</text>
+<text x="863" y="378" text-anchor="middle" font-size="12" fill="#4b5563">city, region</text>
+<rect x="990" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="1103" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_order_flags</text>
+<text x="1103" y="378" text-anchor="middle" font-size="12" fill="#4b5563">channel, status, priority</text>
+<rect x="1230" y="330" width="226" height="64" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+<text x="1343" y="357" text-anchor="middle" font-size="16" font-weight="700" fill="#065f46">dim_campaign</text>
+<text x="1343" y="378" text-anchor="middle" font-size="12" fill="#4b5563">campaign, channel, budget</text>
+<rect x="150" y="100" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="263" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_sales</text>
+<text x="263" y="148" text-anchor="middle" font-size="12" fill="#4b5563">1 row per order line</text>
+<rect x="530" y="100" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="643" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_order_process</text>
+<text x="643" y="148" text-anchor="middle" font-size="12" fill="#4b5563">order to ship to invoice to pay</text>
+<rect x="910" y="100" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="1023" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_sales_targets</text>
+<text x="1023" y="148" text-anchor="middle" font-size="12" fill="#4b5563">1 row per month</text>
+<rect x="1210" y="100" width="226" height="64" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+<text x="1323" y="127" text-anchor="middle" font-size="16" font-weight="700" fill="#374151">security</text>
+<text x="1323" y="148" text-anchor="middle" font-size="12" fill="#4b5563">user email to region (RLS)</text>
+<rect x="270" y="570" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="383" y="597" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_inventory</text>
+<text x="383" y="618" text-anchor="middle" font-size="12" fill="#4b5563">1 row per product per month</text>
+<rect x="750" y="570" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="863" y="597" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_promotion_coverage</text>
+<text x="863" y="618" text-anchor="middle" font-size="12" fill="#4b5563">campaign to product (bridge)</text>
+<rect x="1150" y="570" width="226" height="64" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="1263" y="597" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">fact_campaign_spend</text>
+<text x="1263" y="618" text-anchor="middle" font-size="12" fill="#4b5563">1 row per campaign per day</text>
+<rect x="30" y="672" width="16" height="16" rx="3" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/><text x="54" y="685" font-size="14" fill="#374151">Fact table</text>
+<rect x="170" y="672" width="16" height="16" rx="3" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/><text x="194" y="685" font-size="14" fill="#374151">Dimension</text>
+<rect x="310" y="672" width="16" height="16" rx="3" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/><text x="334" y="685" font-size="14" fill="#374151">Row-level security table</text>
+</svg>
